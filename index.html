@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stock Portfolio Tracker</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- FontAwesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- Custom CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav>
+        <div class="logo">StockTracker</div>
+        <ul class="nav-links">
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#charts">Charts</a></li>
+        </ul>
+        <div class="burger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="hero">
+    <div class="hero-content">
+        <h1 style="color: purple;">Track Your Stocks & Portfolio</h1>
+        <p style="color: black;">Monitor invested stocks and see real-time gains/losses with beautiful charts.</p>
+    </div>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard">
+    <h2>Portfolio Overview</h2>
+    <div class="dashboard-cards">
+        <div class="card">
+            <h3>Total Investment</h3>
+            <p id="totalInvestment">$0</p>
+        </div>
+        <div class="card">
+            <h3>Current Value</h3>
+            <p id="currentValue">$0</p>
+        </div>
+        <div class="card">
+            <h3>Gains / Losses</h3>
+            <p id="gainsLosses">$0</p>
+        </div>
+    </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+    <h2>My Stocks</h2>
+
+    <div class="portfolio-buttons">
+        <button id="addCSV" class="btn">Add CSV</button>
+        <button id="exportCSV" class="btn btn-outline">Export CSV</button>
+        <button id="resetPortfolio" class="btn btn-outline">Reset Portfolio</button>
+        <input type="file" id="csvFile" style="display:none;">
+    </div>
+
+    <form id="stockForm">
+        <input type="text" id="stockName" placeholder="Stock Symbol (e.g., AAPL)" required>
+        <input type="number" id="shares" placeholder="Shares Owned" required>
+        <input type="number" id="price" placeholder="Purchase Price" required>
+        <button type="submit" class="btn">Add Stock</button>
+    </form>
+
+    <table id="stockTable">
+        <thead>
+            <tr>
+                <th>Stock</th>
+                <th>Shares</th>
+                <th>Purchase Price</th>
+                <th>Current Price</th>
+                <th>Gain/Loss</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Stocks dynamically added here -->
+        </tbody>
+    </table>
+</section>
+
+<!-- CHARTS -->
+<section id="charts">
+    <h2>Portfolio Charts</h2>
+    <canvas id="portfolioChart"></canvas>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2025 Stock Portfolio Tracker. All Rights Reserved.</p>
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>

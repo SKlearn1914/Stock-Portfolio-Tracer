@@ -1,0 +1,269 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background: #9b9b9b6b;
+    color: #333;
+}
+
+/* NAVBAR */
+header {
+    background: #0078D4;
+    padding: 1rem 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav .nav-links {
+    display: flex;
+    list-style: none;
+}
+
+nav .nav-links li {
+    margin-left: 2rem;
+}
+
+nav .nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav .nav-links a:hover {
+    color: #ffd700;
+}
+
+.burger {
+    display: none;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.burger div {
+    width: 25px;
+    height: 3px;
+    background: #fff;
+}
+
+/* HERO */
+#hero {
+    text-align: center;
+    padding: 6rem 2rem;
+    background: url('https://source.unsplash.com/1600x900/?stocks,finance') center/cover no-repeat;
+    color: #fff;
+}
+
+#hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+#hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+/* CARDS */
+.dashboard-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    margin: 2rem 0;
+}
+
+.card {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    flex: 1 1 200px;
+    text-align: center;
+}
+
+.card h3 {
+    margin-bottom: 1rem;
+    color: #0078D4;
+}
+
+.card p {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* PORTFOLIO FORM & BUTTONS */
+.portfolio-buttons {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.portfolio-buttons button {
+    padding: 0.7rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    background: #0078D4;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.portfolio-buttons button.btn-outline {
+    background: transparent;
+    color: #0078D4;
+    border: 2px solid #0078D4;
+}
+
+.portfolio-buttons button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.portfolio-buttons button.btn-outline:hover {
+    background: #0078D4;
+    color: #fff;
+}
+
+#stockForm {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+#stockForm input {
+    padding: 0.8rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    flex: 1;
+}
+
+#stockForm .btn {
+    padding: 0.8rem 2rem;
+    border: none;
+    border-radius: 5px;
+    background: #0078D4;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#stockForm .btn:hover {
+    background: #005ea2;
+    transform: translateY(-2px);
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #0078D4;
+    color: #fff;
+}
+
+tr:hover {
+    background: #f0f0f0;
+}
+
+button.delete-btn {
+    padding: 0.5rem 1rem;
+    border: none;
+    background: #ff4d4f;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button.delete-btn:hover {
+    background: #d9363e;
+}
+
+/* CHART */
+#charts {
+    padding: 3rem 5%;
+    background: #fff;
+    border-radius: 10px;
+    margin: 2rem auto;
+    max-width: 1000px;
+}
+
+canvas {
+    width: 100% !important;
+    height: auto !important;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: #0078D4;
+    color: #fff;
+    margin-top: 2rem;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px) {
+    nav .nav-links {
+        display: none;
+        position: absolute;
+        top: 60px;
+        right: 5%;
+        flex-direction: column;
+        background: #0078D4;
+        border-radius: 10px;
+        padding: 1rem;
+    }
+
+    .burger {
+        display: flex;
+    }
+
+    .dashboard-cards {
+        flex-direction: column;
+    }
+
+    #stockForm {
+        flex-direction: column;
+    }
+
+    .portfolio-buttons {
+        flex-direction: column;
+    }
+}
